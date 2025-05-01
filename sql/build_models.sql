@@ -1,0 +1,2 @@
+-- Add the necessary queries to build the data mart models you setup in models.sql
+-- ensure that each statement is terminated by a semicolon;

@@ -1,0 +1,2 @@
+-- Write query againt models created in sql/models.sql to determine the total number of counties
+-- ensure that each statement is terminated by a semicolon;
